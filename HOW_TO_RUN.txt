@@ -18,5 +18,3 @@ Local setup:
 Driver login:
 Use the Driver ID shown after sign-up and the registered mobile number.
 
-Security:
-Never commit database credentials, production passwords, or .env files.
