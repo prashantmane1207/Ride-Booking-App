@@ -1,0 +1,22 @@
+
+Ride Booking App
+================
+
+Requirements:
+- Java 21
+- Maven 3.9+
+- PostgreSQL
+
+Local setup:
+1. Create a PostgreSQL database named ride_booking_app_MVC.
+2. Configure DB_URL, DB_USER, and DB_PASSWORD as environment variables.
+3. Configure RIDE_ADMIN_PASSWORD with a strong, private password.
+4. Run: mvn clean package
+5. Run: mvn exec:java
+6. Open http://localhost:8080
+
+Driver login:
+Use the Driver ID shown after sign-up and the registered mobile number.
+
+Security:
+Never commit database credentials, production passwords, or .env files.
